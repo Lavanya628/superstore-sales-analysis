@@ -25,4 +25,4 @@ superstore-sales-analysis/
 - **dashboard/**: Tableau dashboard file  
 - **images/**: Dashboard screenshot  
 - **README.md**: Project documentation  
-- **Dashboard**: https://public.tableau.com/views/superstore_sales_dashboard_17751363877990/Sheet3?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+- **Dashboard**: https://public.tableau.com/views/superstore_sales_Tableaudashboard/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
